@@ -1,8 +1,12 @@
-
 venv/
 __pycache__/
-.pytest_cache/
 *.pyc
+.pytest_cache/
 *.joblib
-.prefect/
+*.pkl
+Churn_Modelling.csv
+predictions.csv
 .env
+*.env
+projet_clone/
+.prefect/
